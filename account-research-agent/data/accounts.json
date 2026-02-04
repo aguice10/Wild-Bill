@@ -1,0 +1,10 @@
+[
+  {
+    "company_name": "Acme Corp",
+    "website": "https://acme.com"
+  },
+  {
+    "company_name": "TechStartup Inc",
+    "website": "https://techstartup.io"
+  }
+]
